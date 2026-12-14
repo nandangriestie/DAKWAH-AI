@@ -1,0 +1,8 @@
+{
+  "name": "Hati-Hati Dengan Dunia — Remotion Reel Studio",
+  "description": "Video animasi Remotion 9:16 untuk Facebook Reels dan TikTok yang tersinkronisasi dengan voice over kajian Ustadz Syafiq Riza Basalamah bertema Hati-Hati Dengan Dunia, dengan karakter siluet tanpa wajah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
